@@ -1,0 +1,4 @@
+Booking ID,Slot ID,User,Status
+1,1,Chiku,CONFIRMED
+2,1,...,CANCELLED
+3,1,Agam,CONFIRMED
